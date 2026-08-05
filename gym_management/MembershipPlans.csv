@@ -1,0 +1,5 @@
+plan_id,plan_name,duration_months,fee
+1,Monthly,1,1500
+2,Quarterly,3,4000
+3,Half-Yearly,6,7500
+4,Yearly,12,14000
